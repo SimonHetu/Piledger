@@ -1,0 +1,739 @@
+id,date,compte,montant
+121,2025-04-20,Compte courant,-2667
+121,2025-04-20,Services publics,2667
+122,2025-09-27,Compte courant,4484
+122,2025-09-27,Salaire,-4484
+123,2025-09-11,Compte courant,-563
+123,2025-09-11,Transport,563
+124,2025-01-13,Compte courant,-3878
+124,2025-01-13,Voyage,3878
+125,2025-12-01,Compte courant,-4592
+125,2025-12-01,Transport,4592
+126,2025-10-19,Compte courant,4724
+126,2025-10-19,Salaire,-4724
+127,2025-12-29,Compte courant,-697
+127,2025-12-29,Carte de crédit,697
+128,2025-06-11,Compte courant,1543
+128,2025-06-11,Salaire,-1543
+129,2025-10-04,Compte courant,3750
+129,2025-10-04,Salaire,-3750
+130,2025-10-11,Compte courant,589
+130,2025-10-11,Salaire,-589
+131,2025-08-09,Compte courant,-501
+131,2025-08-09,Impôts,501
+132,2025-01-29,Compte courant,1424
+132,2025-01-29,Salaire,-1424
+133,2025-02-05,Compte courant,3266
+133,2025-02-05,Salaire,-3266
+134,2025-04-20,Compte courant,2309
+134,2025-04-20,Salaire,-2309
+135,2025-11-10,Compte courant,-3360
+135,2025-11-10,Nourriture,3360
+136,2025-04-24,Compte courant,-1458
+136,2025-04-24,Transport,1458
+137,2025-07-21,Compte courant,2884
+137,2025-07-21,Salaire,-2884
+138,2025-03-23,Compte courant,3570
+138,2025-03-23,Salaire,-3570
+139,2025-01-21,Compte courant,-2785
+139,2025-01-21,Abonnements,2785
+140,2025-11-25,Compte courant,1723
+140,2025-11-25,Salaire,-1723
+141,2025-06-11,Compte courant,4623
+141,2025-06-11,Salaire,-4623
+142,2025-04-26,Compte courant,-3088
+142,2025-04-26,Impôts,3088
+143,2025-07-14,Compte courant,4902
+143,2025-07-14,Salaire,-4902
+144,2025-05-02,Compte courant,-2407
+144,2025-05-02,Nourriture,2407
+145,2025-08-24,Compte courant,853
+145,2025-08-24,Salaire,-853
+146,2025-05-21,Compte courant,852
+146,2025-05-21,Salaire,-852
+147,2025-11-01,Compte courant,-4468
+147,2025-11-01,Nourriture,4468
+148,2025-09-16,Compte courant,454
+148,2025-09-16,Salaire,-454
+149,2025-02-28,Compte courant,3789
+149,2025-02-28,Salaire,-3789
+150,2025-09-09,Compte courant,-578
+150,2025-09-09,Voyage,578
+151,2025-10-01,Compte courant,-3063
+151,2025-10-01,Loyer,3063
+153,2025-09-16,Compte courant,-1399
+153,2025-09-16,Voyage,1399
+154,2025-11-25,Compte courant,504
+154,2025-11-25,Salaire,-504
+155,2025-03-18,Compte courant,279
+155,2025-03-18,Salaire,-279
+156,2025-11-29,Compte courant,-808
+156,2025-11-29,Transport,808
+157,2025-01-11,Compte courant,-3898
+157,2025-01-11,Carte de crédit,3898
+158,2025-05-02,Compte courant,1479
+158,2025-05-02,Salaire,-1479
+160,2025-12-31,Compte courant,3926
+160,2025-12-31,Salaire,-3926
+161,2025-06-10,Compte courant,-2664
+161,2025-06-10,Abonnements,2664
+162,2025-11-19,Compte courant,-3042
+162,2025-11-19,Cadeaux,3042
+163,2025-01-08,Compte courant,-814
+163,2025-01-08,Impôts,814
+164,2025-03-22,Compte courant,1737
+164,2025-03-22,Salaire,-1737
+165,2025-03-23,Compte courant,-791
+165,2025-03-23,Santé,791
+166,2025-10-23,Compte courant,3465
+166,2025-10-23,Salaire,-3465
+167,2025-08-09,Compte courant,-632
+167,2025-08-09,Divertissement,632
+168,2025-06-18,Compte courant,-3555
+168,2025-06-18,Épargne,3555
+169,2025-04-10,Compte courant,4025
+169,2025-04-10,Salaire,-4025
+170,2025-07-04,Compte courant,-1265
+170,2025-07-04,Impôts,1265
+171,2025-01-01,Compte courant,-376
+171,2025-01-01,Voyage,376
+172,2025-01-31,Compte courant,-2153
+172,2025-01-31,Santé,2153
+173,2025-11-30,Compte courant,-1092
+173,2025-11-30,Nourriture,1092
+174,2025-10-15,Compte courant,4426
+174,2025-10-15,Salaire,-4426
+175,2025-08-01,Compte courant,207
+175,2025-08-01,Salaire,-207
+176,2025-12-07,Compte courant,466
+176,2025-12-07,Salaire,-466
+177,2025-02-15,Compte courant,-613
+177,2025-02-15,Voyage,613
+178,2025-08-12,Compte courant,3214
+178,2025-08-12,Salaire,-3214
+179,2025-03-30,Compte courant,4026
+179,2025-03-30,Salaire,-4026
+180,2025-04-08,Compte courant,1655
+180,2025-04-08,Salaire,-1655
+182,2025-08-02,Compte courant,-1444
+182,2025-08-02,Divertissement,1444
+183,2025-04-25,Compte courant,808
+183,2025-04-25,Salaire,-808
+184,2025-08-06,Compte courant,-316
+184,2025-08-06,Santé,316
+185,2025-02-23,Compte courant,-2652
+185,2025-02-23,Transport,2652
+186,2025-05-25,Compte courant,-2782
+186,2025-05-25,Abonnements,2782
+187,2025-07-07,Compte courant,-4168
+187,2025-07-07,Épargne,4168
+188,2025-07-04,Compte courant,-352
+188,2025-07-04,Services publics,352
+189,2025-02-22,Compte courant,1920
+189,2025-02-22,Salaire,-1920
+190,2025-07-25,Compte courant,-657
+190,2025-07-25,Transport,657
+191,2025-07-24,Compte courant,-464
+191,2025-07-24,Abonnements,464
+192,2025-12-14,Compte courant,-484
+192,2025-12-14,Services publics,484
+193,2025-02-12,Compte courant,-3889
+193,2025-02-12,Loyer,3889
+194,2025-10-15,Compte courant,-3820
+194,2025-10-15,Santé,3820
+195,2025-08-24,Compte courant,-883
+195,2025-08-24,Services publics,883
+196,2025-07-10,Compte courant,3125
+196,2025-07-10,Salaire,-3125
+197,2025-04-27,Compte courant,-1032
+197,2025-04-27,Voyage,1032
+198,2025-03-11,Compte courant,-1491
+198,2025-03-11,Divertissement,1491
+199,2025-07-17,Compte courant,2323
+199,2025-07-17,Salaire,-2323
+200,2025-02-05,Compte courant,-2925
+200,2025-02-05,Loyer,2925
+201,2025-11-04,Compte courant,1489
+201,2025-11-04,Salaire,-1489
+202,2025-10-04,Compte courant,2351
+202,2025-10-04,Salaire,-2351
+203,2025-09-05,Compte courant,2451
+203,2025-09-05,Salaire,-2451
+204,2025-04-15,Compte courant,-1039
+204,2025-04-15,Carte de crédit,1039
+205,2025-03-19,Compte courant,-1486
+205,2025-03-19,Abonnements,1486
+206,2025-05-02,Compte courant,605
+206,2025-05-02,Salaire,-605
+207,2025-04-13,Compte courant,2688
+207,2025-04-13,Salaire,-2688
+208,2025-08-05,Compte courant,-4370
+208,2025-08-05,Services publics,4370
+209,2025-07-26,Compte courant,3250
+209,2025-07-26,Salaire,-3250
+210,2025-07-04,Compte courant,1665
+210,2025-07-04,Salaire,-1665
+211,2025-12-05,Compte courant,-4494
+211,2025-12-05,Abonnements,4494
+212,2025-02-21,Compte courant,-2135
+212,2025-02-21,Impôts,2135
+213,2025-06-15,Compte courant,-2495
+213,2025-06-15,Impôts,2495
+214,2025-08-04,Compte courant,2235
+214,2025-08-04,Salaire,-2235
+215,2025-11-25,Compte courant,-878
+215,2025-11-25,Santé,878
+216,2025-10-02,Compte courant,2352
+216,2025-10-02,Salaire,-2352
+217,2025-01-26,Compte courant,2792
+217,2025-01-26,Salaire,-2792
+218,2025-11-26,Compte courant,-4235
+218,2025-11-26,Voyage,4235
+219,2025-11-04,Compte courant,-1536
+219,2025-11-04,Nourriture,1536
+220,2025-08-14,Compte courant,-322
+220,2025-08-14,Cadeaux,322
+221,2025-07-16,Compte courant,4541
+221,2025-07-16,Salaire,-4541
+223,2025-10-16,Compte courant,3490
+223,2025-10-16,Salaire,-3490
+224,2025-03-07,Compte courant,4999
+224,2025-03-07,Salaire,-4999
+225,2025-04-02,Compte courant,3329
+225,2025-04-02,Salaire,-3329
+227,2025-05-09,Compte courant,4440
+227,2025-05-09,Salaire,-4440
+228,2025-03-08,Compte courant,-1671
+228,2025-03-08,Loyer,1671
+229,2025-09-19,Compte courant,-1206
+229,2025-09-19,Cadeaux,1206
+230,2025-07-18,Compte courant,-4281
+230,2025-07-18,Transport,4281
+231,2025-12-09,Compte courant,-2992
+231,2025-12-09,Nourriture,2992
+232,2025-02-17,Compte courant,-2631
+232,2025-02-17,Nourriture,2631
+233,2025-08-23,Compte courant,4356
+233,2025-08-23,Salaire,-4356
+234,2025-10-20,Compte courant,-661
+234,2025-10-20,Divertissement,661
+235,2025-12-25,Compte courant,-2046
+235,2025-12-25,Cadeaux,2046
+236,2025-11-15,Compte courant,-603
+236,2025-11-15,Abonnements,603
+237,2025-11-12,Compte courant,-4427
+237,2025-11-12,Abonnements,4427
+238,2025-03-20,Compte courant,-2751
+238,2025-03-20,Services publics,2751
+239,2025-06-02,Compte courant,-2174
+239,2025-06-02,Services publics,2174
+240,2025-06-07,Compte courant,2963
+240,2025-06-07,Salaire,-2963
+241,2025-04-02,Compte courant,-2922
+241,2025-04-02,Abonnements,2922
+242,2025-02-21,Compte courant,3390
+242,2025-02-21,Salaire,-3390
+243,2025-08-17,Compte courant,-2028
+243,2025-08-17,Voyage,2028
+244,2025-01-03,Compte courant,-2063
+244,2025-01-03,Transport,2063
+245,2025-07-26,Compte courant,-1653
+245,2025-07-26,Impôts,1653
+246,2025-06-24,Compte courant,4969
+246,2025-06-24,Salaire,-4969
+247,2025-01-01,Compte courant,-720
+247,2025-01-01,Santé,720
+248,2025-08-13,Compte courant,-2718
+248,2025-08-13,Abonnements,2718
+249,2025-04-24,Compte courant,4804
+249,2025-04-24,Salaire,-4804
+250,2025-06-29,Compte courant,-1054
+250,2025-06-29,Abonnements,1054
+251,2025-09-16,Compte courant,2053
+251,2025-09-16,Salaire,-2053
+252,2025-05-25,Compte courant,3883
+252,2025-05-25,Salaire,-3883
+253,2025-12-15,Compte courant,-4420
+253,2025-12-15,Abonnements,4420
+254,2025-12-11,Compte courant,2724
+254,2025-12-11,Salaire,-2724
+255,2025-11-02,Compte courant,-3459
+255,2025-11-02,Santé,3459
+256,2025-11-17,Compte courant,-2072
+256,2025-11-17,Épargne,2072
+257,2025-11-22,Compte courant,-4102
+257,2025-11-22,Transport,4102
+258,2025-05-22,Compte courant,-4077
+258,2025-05-22,Impôts,4077
+259,2025-09-30,Compte courant,4007
+259,2025-09-30,Salaire,-4007
+260,2025-10-04,Compte courant,3396
+260,2025-10-04,Salaire,-3396
+261,2025-10-10,Compte courant,4984
+261,2025-10-10,Salaire,-4984
+262,2025-03-16,Compte courant,-407
+262,2025-03-16,Loyer,407
+263,2025-06-25,Compte courant,-3345
+263,2025-06-25,Cadeaux,3345
+264,2025-05-06,Compte courant,4749
+264,2025-05-06,Salaire,-4749
+265,2025-11-18,Compte courant,1538
+265,2025-11-18,Salaire,-1538
+266,2025-06-19,Compte courant,1942
+266,2025-06-19,Salaire,-1942
+267,2025-11-19,Compte courant,-710
+267,2025-11-19,Abonnements,710
+268,2025-04-20,Compte courant,-1062
+268,2025-04-20,Transport,1062
+269,2025-04-09,Compte courant,-2035
+269,2025-04-09,Santé,2035
+270,2025-11-30,Compte courant,-4932
+270,2025-11-30,Nourriture,4932
+271,2025-01-18,Compte courant,931
+271,2025-01-18,Salaire,-931
+272,2025-10-19,Compte courant,2006
+272,2025-10-19,Salaire,-2006
+273,2025-09-08,Compte courant,-4755
+273,2025-09-08,Santé,4755
+274,2025-02-04,Compte courant,1789
+274,2025-02-04,Salaire,-1789
+275,2025-03-09,Compte courant,-4253
+275,2025-03-09,Loyer,4253
+276,2025-05-19,Compte courant,-4557
+276,2025-05-19,Loyer,4557
+277,2025-05-12,Compte courant,3903
+277,2025-05-12,Salaire,-3903
+278,2025-01-21,Compte courant,-1087
+278,2025-01-21,Abonnements,1087
+279,2025-05-22,Compte courant,-2449
+279,2025-05-22,Cadeaux,2449
+280,2025-04-27,Compte courant,-1183
+280,2025-04-27,Carte de crédit,1183
+281,2025-02-19,Compte courant,1552
+281,2025-02-19,Salaire,-1552
+282,2025-02-08,Compte courant,-2342
+282,2025-02-08,Carte de crédit,2342
+283,2025-07-29,Compte courant,4426
+283,2025-07-29,Salaire,-4426
+284,2025-12-21,Compte courant,-3670
+284,2025-12-21,Divertissement,3670
+285,2025-09-13,Compte courant,-2408
+285,2025-09-13,Impôts,2408
+286,2025-12-19,Compte courant,2317
+286,2025-12-19,Salaire,-2317
+287,2025-09-26,Compte courant,-4719
+287,2025-09-26,Impôts,4719
+288,2025-06-11,Compte courant,-1643
+288,2025-06-11,Santé,1643
+289,2025-08-23,Compte courant,4211
+289,2025-08-23,Salaire,-4211
+291,2025-03-09,Compte courant,4792
+291,2025-03-09,Salaire,-4792
+292,2025-11-24,Compte courant,-582
+292,2025-11-24,Services publics,582
+293,2025-02-09,Compte courant,-4124
+293,2025-02-09,Impôts,4124
+294,2025-06-08,Compte courant,1312
+294,2025-06-08,Salaire,-1312
+295,2025-05-18,Compte courant,-1535
+295,2025-05-18,Nourriture,1535
+296,2025-11-20,Compte courant,1664
+296,2025-11-20,Salaire,-1664
+297,2025-10-01,Compte courant,2790
+297,2025-10-01,Salaire,-2790
+298,2025-08-19,Compte courant,3192
+298,2025-08-19,Salaire,-3192
+299,2025-06-21,Compte courant,4456
+299,2025-06-21,Salaire,-4456
+300,2025-04-29,Compte courant,-3505
+300,2025-04-29,Carte de crédit,3505
+301,2025-05-12,Compte courant,3071
+301,2025-05-12,Salaire,-3071
+302,2025-12-14,Compte courant,-2603
+302,2025-12-14,Santé,2603
+303,2025-12-04,Compte courant,3468
+303,2025-12-04,Salaire,-3468
+304,2025-12-13,Compte courant,2573
+304,2025-12-13,Salaire,-2573
+305,2025-06-13,Compte courant,4390
+305,2025-06-13,Salaire,-4390
+306,2025-01-27,Compte courant,2832
+306,2025-01-27,Salaire,-2832
+307,2025-04-18,Compte courant,4312
+307,2025-04-18,Salaire,-4312
+308,2025-07-11,Compte courant,4706
+308,2025-07-11,Salaire,-4706
+309,2025-05-06,Compte courant,-1894
+309,2025-05-06,Abonnements,1894
+310,2025-06-29,Compte courant,4525
+310,2025-06-29,Salaire,-4525
+311,2025-06-21,Compte courant,4169
+311,2025-06-21,Salaire,-4169
+312,2025-02-26,Compte courant,2647
+312,2025-02-26,Salaire,-2647
+313,2025-08-22,Compte courant,446
+313,2025-08-22,Salaire,-446
+314,2025-06-04,Compte courant,2750
+314,2025-06-04,Salaire,-2750
+315,2025-08-31,Compte courant,-1195
+315,2025-08-31,Impôts,1195
+316,2025-01-12,Compte courant,4400
+316,2025-01-12,Salaire,-4400
+317,2025-07-28,Compte courant,-2927
+317,2025-07-28,Voyage,2927
+318,2025-06-27,Compte courant,3284
+318,2025-06-27,Salaire,-3284
+319,2025-09-12,Compte courant,714
+319,2025-09-12,Salaire,-714
+320,2025-06-25,Compte courant,4051
+320,2025-06-25,Salaire,-4051
+321,2025-08-20,Compte courant,-1974
+321,2025-08-20,Nourriture,1974
+322,2025-09-27,Compte courant,1041
+322,2025-09-27,Salaire,-1041
+323,2025-11-16,Compte courant,1125
+323,2025-11-16,Salaire,-1125
+324,2025-12-20,Compte courant,3409
+324,2025-12-20,Salaire,-3409
+325,2025-05-06,Compte courant,-2806
+325,2025-05-06,Loyer,2806
+326,2025-02-14,Compte courant,4643
+326,2025-02-14,Salaire,-4643
+327,2025-01-01,Compte courant,405
+327,2025-01-01,Salaire,-405
+328,2025-10-27,Compte courant,1813
+328,2025-10-27,Salaire,-1813
+329,2025-11-17,Compte courant,-3031
+329,2025-11-17,Impôts,3031
+330,2025-10-06,Compte courant,-3466
+330,2025-10-06,Carte de crédit,3466
+331,2025-01-07,Compte courant,-2291
+331,2025-01-07,Divertissement,2291
+332,2025-06-09,Compte courant,-4509
+332,2025-06-09,Abonnements,4509
+333,2025-09-13,Compte courant,856
+333,2025-09-13,Salaire,-856
+334,2025-11-21,Compte courant,4662
+334,2025-11-21,Salaire,-4662
+335,2025-04-30,Compte courant,2896
+335,2025-04-30,Salaire,-2896
+336,2025-04-04,Compte courant,760
+336,2025-04-04,Salaire,-760
+337,2025-09-30,Compte courant,-1064
+337,2025-09-30,Cadeaux,1064
+338,2025-03-08,Compte courant,876
+338,2025-03-08,Salaire,-876
+339,2025-04-11,Compte courant,438
+339,2025-04-11,Salaire,-438
+340,2025-12-14,Compte courant,1894
+340,2025-12-14,Salaire,-1894
+341,2025-10-14,Compte courant,-2144
+341,2025-10-14,Divertissement,2144
+342,2025-11-14,Compte courant,-1982
+342,2025-11-14,Loyer,1982
+343,2025-05-02,Compte courant,-2635
+343,2025-05-02,Voyage,2635
+344,2025-06-16,Compte courant,4048
+344,2025-06-16,Salaire,-4048
+345,2025-02-03,Compte courant,-460
+345,2025-02-03,Nourriture,460
+346,2025-11-23,Compte courant,823
+346,2025-11-23,Salaire,-823
+347,2025-11-18,Compte courant,-1068
+347,2025-11-18,Santé,1068
+348,2025-03-26,Compte courant,3142
+348,2025-03-26,Salaire,-3142
+349,2025-07-29,Compte courant,3885
+349,2025-07-29,Salaire,-3885
+350,2025-04-22,Compte courant,167
+350,2025-04-22,Salaire,-167
+351,2025-12-28,Compte courant,-2952
+351,2025-12-28,Services publics,2952
+352,2025-09-02,Compte courant,396
+352,2025-09-02,Salaire,-396
+353,2025-02-12,Compte courant,2199
+353,2025-02-12,Salaire,-2199
+354,2025-08-12,Compte courant,1323
+354,2025-08-12,Salaire,-1323
+355,2025-01-15,Compte courant,3083
+355,2025-01-15,Salaire,-3083
+356,2025-04-24,Compte courant,1233
+356,2025-04-24,Salaire,-1233
+357,2025-04-28,Compte courant,451
+357,2025-04-28,Salaire,-451
+358,2025-10-09,Compte courant,-2291
+358,2025-10-09,Carte de crédit,2291
+359,2025-05-21,Compte courant,2147
+359,2025-05-21,Salaire,-2147
+360,2025-01-27,Compte courant,4560
+360,2025-01-27,Salaire,-4560
+362,2025-01-15,Compte courant,-4021
+362,2025-01-15,Services publics,4021
+363,2025-06-13,Compte courant,3736
+363,2025-06-13,Salaire,-3736
+364,2025-12-01,Compte courant,2507
+364,2025-12-01,Salaire,-2507
+365,2025-05-20,Compte courant,-3846
+365,2025-05-20,Épargne,3846
+366,2025-11-20,Compte courant,2404
+366,2025-11-20,Salaire,-2404
+367,2025-09-27,Compte courant,1818
+367,2025-09-27,Salaire,-1818
+368,2025-12-19,Compte courant,443
+368,2025-12-19,Salaire,-443
+369,2025-05-15,Compte courant,-4540
+369,2025-05-15,Impôts,4540
+370,2025-04-02,Compte courant,-2879
+370,2025-04-02,Épargne,2879
+371,2025-08-15,Compte courant,-1801
+371,2025-08-15,Santé,1801
+372,2025-02-11,Compte courant,1255
+372,2025-02-11,Salaire,-1255
+373,2025-08-27,Compte courant,-3709
+373,2025-08-27,Abonnements,3709
+374,2025-02-06,Compte courant,3455
+374,2025-02-06,Salaire,-3455
+375,2025-08-06,Compte courant,192
+375,2025-08-06,Salaire,-192
+376,2025-07-18,Compte courant,-606
+376,2025-07-18,Divertissement,606
+377,2025-11-30,Compte courant,2794
+377,2025-11-30,Salaire,-2794
+378,2025-05-11,Compte courant,4539
+378,2025-05-11,Salaire,-4539
+379,2025-04-01,Compte courant,-471
+379,2025-04-01,Transport,471
+380,2025-06-14,Compte courant,1327
+380,2025-06-14,Salaire,-1327
+381,2025-01-18,Compte courant,-2003
+381,2025-01-18,Cadeaux,2003
+382,2025-10-28,Compte courant,1117
+382,2025-10-28,Salaire,-1117
+383,2025-07-12,Compte courant,1274
+383,2025-07-12,Salaire,-1274
+384,2025-09-18,Compte courant,-2997
+384,2025-09-18,Cadeaux,2997
+385,2025-08-10,Compte courant,-3823
+385,2025-08-10,Nourriture,3823
+386,2025-07-14,Compte courant,2649
+386,2025-07-14,Salaire,-2649
+387,2025-11-03,Compte courant,-2942
+387,2025-11-03,Carte de crédit,2942
+388,2025-04-19,Compte courant,2342
+388,2025-04-19,Salaire,-2342
+389,2025-11-25,Compte courant,1265
+389,2025-11-25,Salaire,-1265
+390,2025-08-23,Compte courant,-4595
+390,2025-08-23,Nourriture,4595
+391,2025-05-02,Compte courant,-4295
+391,2025-05-02,Divertissement,4295
+392,2025-04-03,Compte courant,2404
+392,2025-04-03,Salaire,-2404
+393,2025-04-24,Compte courant,-3094
+393,2025-04-24,Carte de crédit,3094
+394,2025-08-01,Compte courant,-1927
+394,2025-08-01,Voyage,1927
+395,2025-04-17,Compte courant,-3704
+395,2025-04-17,Transport,3704
+396,2025-08-24,Compte courant,-1478
+396,2025-08-24,Abonnements,1478
+397,2025-11-11,Compte courant,339
+397,2025-11-11,Salaire,-339
+398,2025-11-29,Compte courant,-2385
+398,2025-11-29,Nourriture,2385
+399,2025-05-19,Compte courant,1190
+399,2025-05-19,Salaire,-1190
+400,2025-06-24,Compte courant,-4983
+400,2025-06-24,Carte de crédit,4983
+401,2025-06-10,Compte courant,4890
+401,2025-06-10,Salaire,-4890
+402,2025-09-10,Compte courant,-2475
+402,2025-09-10,Services publics,2475
+403,2025-06-30,Compte courant,3215
+403,2025-06-30,Salaire,-3215
+404,2025-12-12,Compte courant,-2356
+404,2025-12-12,Services publics,2356
+405,2025-05-24,Compte courant,4290
+405,2025-05-24,Salaire,-4290
+406,2025-11-09,Compte courant,1272
+406,2025-11-09,Salaire,-1272
+407,2025-10-10,Compte courant,-1286
+407,2025-10-10,Cadeaux,1286
+408,2025-02-24,Compte courant,2117
+408,2025-02-24,Salaire,-2117
+409,2025-06-18,Compte courant,-4884
+409,2025-06-18,Nourriture,4884
+410,2025-11-04,Compte courant,1550
+410,2025-11-04,Salaire,-1550
+411,2025-01-08,Compte courant,-2684
+411,2025-01-08,Impôts,2684
+412,2025-08-29,Compte courant,2310
+412,2025-08-29,Salaire,-2310
+413,2025-02-04,Compte courant,-2001
+413,2025-02-04,Services publics,2001
+414,2025-05-27,Compte courant,2211
+414,2025-05-27,Salaire,-2211
+415,2025-05-30,Compte courant,-2261
+415,2025-05-30,Divertissement,2261
+416,2025-10-31,Compte courant,887
+416,2025-10-31,Salaire,-887
+417,2025-04-10,Compte courant,573
+417,2025-04-10,Salaire,-573
+418,2025-11-13,Compte courant,1025
+418,2025-11-13,Salaire,-1025
+419,2025-03-09,Compte courant,3341
+419,2025-03-09,Salaire,-3341
+421,2025-06-30,Compte courant,2089
+421,2025-06-30,Salaire,-2089
+422,2025-05-30,Compte courant,-3825
+422,2025-05-30,Carte de crédit,3825
+424,2025-05-17,Compte courant,-3518
+424,2025-05-17,Santé,3518
+425,2025-02-26,Compte courant,2843
+425,2025-02-26,Salaire,-2843
+426,2025-08-30,Compte courant,1658
+426,2025-08-30,Salaire,-1658
+427,2025-12-25,Compte courant,4497
+427,2025-12-25,Salaire,-4497
+428,2025-06-14,Compte courant,2988
+428,2025-06-14,Salaire,-2988
+429,2025-12-27,Compte courant,669
+429,2025-12-27,Salaire,-669
+430,2025-04-14,Compte courant,969
+430,2025-04-14,Salaire,-969
+431,2025-12-12,Compte courant,-4899
+431,2025-12-12,Cadeaux,4899
+432,2025-10-09,Compte courant,-2762
+432,2025-10-09,Santé,2762
+433,2025-11-17,Compte courant,3879
+433,2025-11-17,Salaire,-3879
+434,2025-06-19,Compte courant,3436
+434,2025-06-19,Salaire,-3436
+435,2025-01-22,Compte courant,710
+435,2025-01-22,Salaire,-710
+436,2025-01-23,Compte courant,1565
+436,2025-01-23,Salaire,-1565
+437,2025-01-23,Compte courant,-1713
+437,2025-01-23,Abonnements,1713
+438,2025-05-26,Compte courant,-4776
+438,2025-05-26,Loyer,4776
+439,2025-11-10,Compte courant,-4938
+439,2025-11-10,Santé,4938
+440,2025-04-06,Compte courant,1336
+440,2025-04-06,Salaire,-1336
+441,2025-03-24,Compte courant,-2118
+441,2025-03-24,Cadeaux,2118
+442,2025-02-15,Compte courant,-4163
+442,2025-02-15,Divertissement,4163
+443,2025-08-04,Compte courant,-1457
+443,2025-08-04,Cadeaux,1457
+444,2025-07-19,Compte courant,3223
+444,2025-07-19,Salaire,-3223
+445,2025-06-13,Compte courant,1323
+445,2025-06-13,Salaire,-1323
+446,2025-11-23,Compte courant,-1674
+446,2025-11-23,Loyer,1674
+447,2025-11-14,Compte courant,-2418
+447,2025-11-14,Nourriture,2418
+448,2025-09-25,Compte courant,-3579
+448,2025-09-25,Nourriture,3579
+449,2025-01-14,Compte courant,1033
+449,2025-01-14,Salaire,-1033
+450,2025-03-07,Compte courant,-944
+450,2025-03-07,Transport,944
+451,2025-11-13,Compte courant,-4094
+451,2025-11-13,Nourriture,4094
+452,2025-03-06,Compte courant,2776
+452,2025-03-06,Salaire,-2776
+453,2025-07-16,Compte courant,751
+453,2025-07-16,Salaire,-751
+454,2025-01-30,Compte courant,854
+454,2025-01-30,Salaire,-854
+455,2025-09-13,Compte courant,-4478
+455,2025-09-13,Impôts,4478
+456,2025-12-21,Compte courant,1719
+456,2025-12-21,Salaire,-1719
+457,2025-03-07,Compte courant,2162
+457,2025-03-07,Salaire,-2162
+458,2025-01-10,Compte courant,3747
+458,2025-01-10,Salaire,-3747
+459,2025-06-26,Compte courant,-243
+459,2025-06-26,Impôts,243
+460,2025-12-28,Compte courant,-2874
+460,2025-12-28,Services publics,2874
+461,2025-10-15,Compte courant,2265
+461,2025-10-15,Salaire,-2265
+462,2025-07-12,Compte courant,4786
+462,2025-07-12,Salaire,-4786
+463,2025-05-10,Compte courant,-1430
+463,2025-05-10,Impôts,1430
+464,2025-02-27,Compte courant,-1670
+464,2025-02-27,Impôts,1670
+465,2025-03-27,Compte courant,-2646
+465,2025-03-27,Impôts,2646
+466,2025-09-30,Compte courant,4525
+466,2025-09-30,Salaire,-4525
+467,2025-09-01,Compte courant,4747
+467,2025-09-01,Salaire,-4747
+468,2025-12-30,Compte courant,260
+468,2025-12-30,Salaire,-260
+470,2025-06-17,Compte courant,2351
+470,2025-06-17,Salaire,-2351
+471,2025-01-09,Compte courant,4769
+471,2025-01-09,Salaire,-4769
+472,2025-05-25,Compte courant,3047
+472,2025-05-25,Salaire,-3047
+473,2025-12-29,Compte courant,-2874
+473,2025-12-29,Santé,2874
+474,2025-05-11,Compte courant,3052
+474,2025-05-11,Salaire,-3052
+475,2025-11-19,Compte courant,-4637
+475,2025-11-19,Divertissement,4637
+476,2025-03-01,Compte courant,-776
+476,2025-03-01,Cadeaux,776
+477,2025-10-11,Compte courant,3083
+477,2025-10-11,Salaire,-3083
+478,2025-11-17,Compte courant,-4147
+478,2025-11-17,Voyage,4147
+479,2025-11-10,Compte courant,2979
+479,2025-11-10,Salaire,-2979
+480,2025-05-20,Compte courant,4748
+480,2025-05-20,Salaire,-4748
+481,2025-08-09,Compte courant,4541
+481,2025-08-09,Salaire,-4541
+482,2025-01-25,Compte courant,2614
+482,2025-01-25,Salaire,-2614
+483,2025-07-13,Compte courant,-4701
+483,2025-07-13,Nourriture,4701
+484,2025-10-07,Compte courant,-2656
+484,2025-10-07,Épargne,2656
+485,2025-10-03,Compte courant,514
+485,2025-10-03,Salaire,-514
+486,2025-12-19,Compte courant,-2175
+486,2025-12-19,Santé,2175
+489,2025-09-07,Compte courant,1399
+489,2025-09-07,Salaire,-1399
+490,2025-01-21,Compte courant,-1929
+490,2025-01-21,Loyer,1929
+491,2025-11-16,Compte courant,-1828
+491,2025-11-16,Nourriture,1828
+492,2025-06-04,Compte courant,-4956
+492,2025-06-04,Impôts,4956
+493,2025-04-05,Compte courant,-383
+493,2025-04-05,Abonnements,383
+494,2025-01-22,Compte courant,2617
+494,2025-01-22,Salaire,-2617
+495,2025-08-14,Compte courant,-1880
+495,2025-08-14,Divertissement,1880
+496,2025-12-15,Compte courant,-174
+496,2025-12-15,Abonnements,174
+497,2025-10-14,Compte courant,3928
+497,2025-10-14,Salaire,-3928
+498,2025-03-02,Compte courant,259
+498,2025-03-02,Salaire,-259
+499,2025-12-16,Compte courant,-3711
+499,2025-12-16,Nourriture,3711
+500,2025-02-17,Compte courant,-2716
+500,2025-02-17,Solde d'ouverture,2716
+501,2025-12-31,Compte courant,10000
+501,2025-12-31,Salaire,-10000

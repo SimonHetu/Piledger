@@ -1,0 +1,27 @@
+id,name,type
+1001,Compte courant,actif
+1002,Épargne,actif
+2001,Carte de crédit,passif
+3001,Solde d'ouverture,capitaux propres
+4001,Salaire,revenu
+5001,Nourriture,dépense
+5002,Voyage,dépense
+
+1003,Épargne bancaire,actif
+1004,Caisse (espèces),actif
+1005,Placements à court terme,actif
+1006,Immobilisations (voiture),actif
+1007,Immobilisations (ordinateur),actif
+2002,Hypothèque,passif
+2003,Prêt étudiant,passif
+2004,Fournisseurs à payer,passif
+3002,Capital social,capitaux propres
+4002,Intérêts bancaires,revenu
+4003,Dividendes reçus,revenu
+4004,Vente de services,revenu
+5011,Assurances,dépense
+5012,Internet,dépense
+5013,Électricité,dépense
+
+
+

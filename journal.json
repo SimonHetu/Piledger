@@ -1,0 +1,8 @@
+{
+  "transactions": ["data/transactions.csv", "data/transactions2.csv"],
+  "accounts": ["data/accounts.csv", "data/accounts2.csv"],
+  "delimiter": ",",
+  "encoding": "utf-8",
+  "has_header": true
+}
+

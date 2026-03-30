@@ -1,0 +1,36 @@
+id,date,compte,montant
+104,2025-01-02,Solde d'ouverture,-2000
+104,2025-01-02,Épargne bancaire,2000
+105,2025-02-15,Compte courant,-150
+105,2025-02-15,Caisse (espèces),150
+106,2025-03-05,Placements à court terme,-800
+106,2025-03-05,Compte courant,800
+107,2025-04-01,Immobilisations (voiture),-12000
+107,2025-04-01,Hypothèque,12000
+108,2025-04-10,Immobilisations (ordinateur),-1800
+108,2025-04-10,Carte de crédit,1800
+109,2025-05-02,Prêt étudiant,-5000
+109,2025-05-02,Compte courant,5000
+110,2025-06-12,Fournisseurs à payer,-600
+110,2025-06-12,Compte courant,600
+111,2025-07-01,Capital social,10000
+111,2025-07-01,Solde d'ouverture,-10000
+112,2025-07-14,Intérêts bancaires,25
+112,2025-07-14,Épargne bancaire,-25
+113,2025-08-09,Dividendes reçus,340
+113,2025-08-09,Compte courant,-340
+114,2025-08-20,Vente de services,1800
+114,2025-08-20,Compte courant,-1800
+115,2025-09-05,Loyer,900
+115,2025-09-05,Compte courant,-900
+116,2025-09-15,Électricité,120
+116,2025-09-15,Carte de crédit,-120
+117,2025-09-20,Internet,85
+117,2025-09-20,Carte de crédit,-85
+118,2025-10-03,Transport,60
+118,2025-10-03,Caisse (espèces),-60
+119,2025-10-11,Divertissement,150
+119,2025-10-11,Carte de crédit,-150
+120,2025-10-25,Assurances,220
+120,2025-10-25,Compte courant,-220
+
